@@ -18,47 +18,45 @@
   </tr>
   <tr>
     <td>
-      <b>languages</b><br />
-      <img src="https://img.shields.io/badge/-TypeScript-111?style=flat-square&logo=typescript&logoColor=3178C6"/>
-      <img src="https://img.shields.io/badge/-JavaScript-111?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
-      <img src="https://img.shields.io/badge/-Python-111?style=flat-square&logo=python&logoColor=FFDE57"/>
-      <img src="https://img.shields.io/badge/-Rust-111?style=flat-square&logo=rust&logoColor=DEA584"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>frontend</b><br />
-      <img src="https://img.shields.io/badge/-React-111?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/-Next.js-111?style=flat-square&logo=nextdotjs&logoColor=ffffff"/>
-      <img src="https://img.shields.io/badge/-Svelte-111?style=flat-square&logo=svelte&logoColor=FF3E00"/>
-      <img src="https://img.shields.io/badge/-Vite-111?style=flat-square&logo=vite&logoColor=646CFF"/>
-      <img src="https://img.shields.io/badge/-Tailwind_CSS-111?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
-      <img src="https://img.shields.io/badge/-Framer_Motion-111?style=flat-square&logo=framer&logoColor=0055FF"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>ai</b><br />
-      <img src="https://img.shields.io/badge/-Claude-111?style=flat-square&logo=claude&logoColor=D97757"/>
-      <img src="https://img.shields.io/badge/-Gemini-111?style=flat-square&logo=googlegemini&logoColor=8E75B2"/>
-      <img src="https://img.shields.io/badge/-AI_SDK-111?style=flat-square&logo=vercel&logoColor=ffffff"/>
+      <b>how i build</b><br />
+      <img src="https://img.shields.io/badge/-Claude_Code-111?style=flat-square&logo=claude&logoColor=D97757"/>
+      <img src="https://img.shields.io/badge/-Claude_API-111?style=flat-square&logo=anthropic&logoColor=D4A27F"/>
       <img src="https://img.shields.io/badge/-MCP-111?style=flat-square&logo=modelcontextprotocol&logoColor=ffffff"/>
-      <img src="https://img.shields.io/badge/-Hugging_Face-111?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
+      <img src="https://img.shields.io/badge/-AI_agents-111?style=flat-square"/>
+      <img src="https://img.shields.io/badge/-Prompt_and_spec_writing-111?style=flat-square"/>
+      <img src="https://img.shields.io/badge/-System_architecture-111?style=flat-square"/>
     </td>
   </tr>
   <tr>
     <td>
-      <b>infra</b><br />
+      <b>what my products run on</b><br />
+      <img src="https://img.shields.io/badge/-TypeScript-111?style=flat-square&logo=typescript&logoColor=3178C6"/>
+      <img src="https://img.shields.io/badge/-Next.js-111?style=flat-square&logo=nextdotjs&logoColor=ffffff"/>
+      <img src="https://img.shields.io/badge/-React-111?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/-SvelteKit-111?style=flat-square&logo=svelte&logoColor=FF3E00"/>
+      <img src="https://img.shields.io/badge/-Tailwind_CSS-111?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
       <img src="https://img.shields.io/badge/-Supabase-111?style=flat-square&logo=supabase&logoColor=3FCF8E"/>
       <img src="https://img.shields.io/badge/-Postgres-111?style=flat-square&logo=postgresql&logoColor=4169E1"/>
       <img src="https://img.shields.io/badge/-Prisma-111?style=flat-square&logo=prisma&logoColor=ffffff"/>
-      <img src="https://img.shields.io/badge/-Node.js-111?style=flat-square&logo=nodedotjs&logoColor=5FA04E"/>
-      <img src="https://img.shields.io/badge/-Express-111?style=flat-square&logo=express&logoColor=ffffff"/>
+      <img src="https://img.shields.io/badge/-Tauri-111?style=flat-square&logo=tauri&logoColor=24C8D8"/>
       <img src="https://img.shields.io/badge/-Vercel-111?style=flat-square&logo=vercel&logoColor=ffffff"/>
       <img src="https://img.shields.io/badge/-Cloudflare-111?style=flat-square&logo=cloudflare&logoColor=F38020"/>
-      <img src="https://img.shields.io/badge/-Tauri-111?style=flat-square&logo=tauri&logoColor=24C8D8"/>
-      <img src="https://img.shields.io/badge/-Electron-111?style=flat-square&logo=electron&logoColor=47848F"/>
-      <img src="https://img.shields.io/badge/-Vitest-111?style=flat-square&logo=vitest&logoColor=6E9F18"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>engineering background</b><br />
+      <img src="https://img.shields.io/badge/-Mechatronics-111?style=flat-square"/>
+      <img src="https://img.shields.io/badge/-Electronics-111?style=flat-square"/>
+      <img src="https://img.shields.io/badge/-Circuit_design-111?style=flat-square"/>
+      <img src="https://img.shields.io/badge/-Powertrain_%28Team_Gladiator%29-111?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>currently learning</b><br />
+      <img src="https://img.shields.io/badge/-Python-111?style=flat-square&logo=python&logoColor=FFDE57"/>
+      <br /><sub>writing it by hand, not by prompt</sub>
     </td>
   </tr>
 </table>

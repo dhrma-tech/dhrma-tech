@@ -9,11 +9,11 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://crabwalk.pages.dev"><img width="49%" src="assets/crabwalk.webp" alt="Crabwalk: the Ratnagiri home page, an illustrated night coastline with a dotted route through Jaigad, Ganpatipule, Ratnadurg and Pawas." /></a>
+      <a href="https://dev-tube-eight.vercel.app"><img width="49%" src="assets/cubicle.webp" alt="Cubicle: the home page with topic chips, a Today card for building a study plan and a grid of lecture videos from MIT, Andrej Karpathy and 3Blue1Brown." /></a>
       <a href="https://bobby-chess.vercel.app"><img width="49%" src="assets/bobby.webp" alt="Bobby: a chess board at the starting position, with the move panel on the left and the Ask Bobby coach panel on the right." /></a>
       <br />
       <a href="https://copy-dogg.vercel.app"><img width="49%" src="assets/copydogg.webp" alt="CopyDogg: the headline Posts that sound like you. Not like a press release., above a live writing demo." /></a>
-      <a href="https://dharma-phi.vercel.app"><img width="49%" src="assets/portfolio.webp" alt="Dharma's portfolio: a night-sky banner with Mount Fuji and a torii gate above the profile card and project list." /></a>
+      <a href="https://github.com/dhrma-tech/ScanRoll"><img width="49%" src="assets/scanroll.webp" alt="ScanRoll: the landing page headline ScanRoll QR Code attendance for colleges, beside a live session card with a QR code and 23 of 48 students present." /></a>
     </td>
   </tr>
   <tr>
